@@ -1,7 +1,11 @@
 ### RWM - Window Manager for true 3D computing environment
-Virtual becomes real by bringing a real computer into virtual world.
-It is assumed that Oculus Rift as a primary screen.
-Of coarse, it is expected to be able to use in a normal screen.
+It makes virtual to real by bringing a real computer into virtual world.
+
+#### TINY ROADMAP(How can i "markdown" nested list?)
+
+1. Build simple virtual world.<-[now in progress]
+- Bring windows into the virtual world.
+
 ***
 仮想世界に現実のコンピュータを持ち込むことで仮想世界を現実にしてリアルワールドにさよならしてしまおうというプロジェクト。現在の開発段階ではプライマリな画面としてOculus Riftを想定しているがRiftはそんなに普及しているわけではないので普通の画面でも使えるようにする予定。
 ***
