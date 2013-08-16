@@ -10,4 +10,5 @@
 - プライマリな画面としてOculus Riftを想定している(がRiftはそんなに普及しているわけではないので普通の画面でも使えるようにする予定)。
 
 ***
-![今はこんな感じの画面が出てる](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-ash4/1011456_372342126227098_866625938_n.jpg)
+Real window appears!
+![やっと窓が出るようになった](http://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-prn2/1174914_373913152736662_202977682_n.jpg)
