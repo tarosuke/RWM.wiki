@@ -11,4 +11,4 @@
 
 ***
 Real window appears!
-![やっと窓が出るようになった](http://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-prn2/1174914_373913152736662_202977682_n.jpg)
+![やっと窓が出るようになった](http://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-frc3/1093769_374860022641975_1716436692_o.jpg)
