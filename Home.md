@@ -11,4 +11,4 @@
 
 ***
 Real window appears!
-![やっと窓が出るようになった](http://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-frc3/1093769_374860022641975_1716436692_o.jpg)
+![表示されている窓っぽいものは本物のXの窓](http://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-prn2/1093804_375413499253294_714008017_o.jpg)
