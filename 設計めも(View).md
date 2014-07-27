@@ -1,0 +1,1 @@
+描画制御が役目。属する抽象クラスはDisplay、View、Headtrackerなど。
