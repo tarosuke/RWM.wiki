@@ -14,4 +14,4 @@
 Real window appears!
 ![表示されている窓っぽいものは本物のXの窓](http://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-prn2/1093804_375413499253294_714008017_o.jpg)
 
-[動画は埋め込めないのでこの先に(and there're movies)](http://www.youtube.com/channel/UCdhs_1SueR1cF9ca_jK1mlg/videos)
+[動画は埋め込めないのでこの先に(and there're screencasts)](http://www.youtube.com/channel/UCdhs_1SueR1cF9ca_jK1mlg/videos)
