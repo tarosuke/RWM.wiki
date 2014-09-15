@@ -1,4 +1,4 @@
-### RWM - A case of virtual-existence by bringing real computers into the virtual world.
+### wOCE(codename RWM) - A case of virtual-existence by bringing real computers into the virtual world.
 # What it will be
 - A Window Manager with/without X.
 - A First person view virtual world.
