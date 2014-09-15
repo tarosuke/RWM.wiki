@@ -1,5 +1,0 @@
-描画制御が役目。属する抽象クラスはDisplay、View、Headtracker、Ambientなど。
-
-<p>最初に作られるのはX11対応なDisplayの子クラスであるXDisplay。DisplayがViewのファクトリ(View::New)を呼び、View::Newが各子クラスのファクトリを使ってハードウェアをチェックして適切なクラスを選択してnewして返すことで各種VRHMDに対応する。</p>
-<p>Displayはイベントの配信もする。XDisplayがXのイベントを受け取ってRWMのイベントに変換してDisplay→Windowの経路で配信する。さらにWindowがXの窓に同期して存在するXWindowのインスタンスの場合、XWindowがRWMのイベントをXのイベントに再変換してXサーバに配信し直す。</p>
-<p>描画制御はViewが担当する。</p>
