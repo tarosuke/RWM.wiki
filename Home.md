@@ -3,6 +3,8 @@
 - A computing environment.
 - A communication tool on virtual world.
 
+Project has moved to [here](https://bitbucket.org/tarosuke/wodm).
+
 ***
 仮想世界に現実のコンピュータを持ち込むことで仮想世界でコンピュータを使えるようにしてリアルワールドにさよならしてしまおうというプロジェクト。類似コンセプトのプロジェクトはあるが、あっちは画面をそのまま持ち込んでいるが本プロジェクトでは窓単位で持ち込むという違いがある。
 
@@ -11,6 +13,8 @@
 - Xのwindow managerを実装して下位互換性を確保することでXの窓も「あっち」へ持ち込む。
 - プライマリな画面としてOculus Riftを想定している
 <p>他のVRHMDも順次使えるようにしていきたいが普通の画面はサポートしたところで実用的ではないだろう。というのはVRHMDの高くはない解像度で広い領域を使えるように設計していたらヘッドトラックなしでは使い物にならないものになったから。よって普通の画面はサポートしない。描画領域広いと処理重いし。</p>
+
+このプロジェクトは [こちら](https://bitbucket.org/tarosuke/wodm) に移動しました。
 
 ***
 Real window appears!
